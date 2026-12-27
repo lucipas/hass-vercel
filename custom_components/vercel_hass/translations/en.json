@@ -1,0 +1,28 @@
+{
+  "config": {
+    "abort": { "already_configured": "This Vercel account/team is already configured" },
+    "error": { "invalid_auth": "Vercel rejected that token (or team ID)" },
+    "step": {
+      "user": {
+        "title": "Vercel",
+        "description": "Paste an access token (Vercel → Account Settings → Tokens). Team ID is only needed for team-scoped projects (Team Settings → General). Projects optionally filters to comma-separated project names.",
+        "data": {
+          "token": "Access token",
+          "team_id": "Team ID (optional)",
+          "projects": "Only these projects (optional)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vercel options",
+        "data": {
+          "projects": "Only these projects (blank = all)",
+          "poll_interval": "Poll interval (minutes)"
+        }
+      }
+    }
+  }
+}

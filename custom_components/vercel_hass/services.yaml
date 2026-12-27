@@ -1,0 +1,23 @@
+redeploy:
+  name: Redeploy
+  description: Redeploy a recent deployment (same source, new build).
+  fields:
+    deployment:
+      name: Deployment or project
+      description: Deployment ID, or a project name to redeploy its latest deployment.
+      required: true
+      selector:
+        text:
+cancel_deployment:
+  name: Cancel deployment
+  description: Cancel an in-progress deployment.
+  fields:
+    deployment:
+      name: Deployment or project
+      description: Deployment ID, or a project name for its latest deployment.
+      required: true
+      selector:
+        text:
+refresh:
+  name: Refresh
+  description: Poll Vercel now instead of waiting for the next interval.

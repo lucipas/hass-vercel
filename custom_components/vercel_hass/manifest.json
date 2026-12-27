@@ -1,0 +1,11 @@
+{
+  "codeowners": ["@lucipas"],
+  "config_flow": true,
+  "documentation": "https://github.com/lucipas/hass-vercel",
+  "domain": "vercel_hass",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/lucipas/hass-vercel/issues",
+  "name": "Vercel",
+  "requirements": [],
+  "version": "0.1.0"
+}
